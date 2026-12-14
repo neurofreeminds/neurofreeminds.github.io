@@ -54,8 +54,8 @@ button:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--coral);out
  <div class="wrap">
   <div>
    <div class="tag"><span>Medical education</span><span>Scientific events</span><span>HCP engagement</span><span>LATAM</span></div>
-   <h1>Four virtual scientific events in four Latin American countries in twelve months</h1>
-   <p class="sub">NeuroFreeMinds is a free medical education programme on neuroscience and mental health. Each edition is built with local medical leaders and institutions, delivered live in Spanish, and open to healthcare professionals, students, caregivers and families.</p>
+   <h1>A medical education programme across four Latin American countries in twelve months</h1>
+   <p class="sub">NeuroFreeMinds is a free medical education programme on neuroscience and mental health. Each edition is built with local medical leaders and institutions, delivered live online in Spanish, and open to healthcare professionals, students, caregivers and families.</p>
    <p class="by">Founded and led by George E. Barreto, PhD</p>
   </div>
   <svg class="net" id="net" viewBox="60 0 500 490" role="img" aria-label="Network of NeuroFreeMinds editions in Bolivia, Paraguay, Colombia and Peru, with Brazil next">
@@ -206,7 +206,7 @@ blockquote small{display:block;font-family:"Source Sans 3",sans-serif;font-size:
 </style>
 <section class="band dark" id="feedback">
  <div class="wrap">
-  <h2>Participants stayed for the science and asked for more</h2>
+  <h2>Most live participants stayed an hour or more</h2>
   <p class="lead">Retention comes from Microsoft Teams attendance data. Satisfaction comes from the post-event survey run after the Colombia edition (8 respondents).</p>
   <div class="rings" id="rings"></div>
   <div class="two">
@@ -258,11 +258,11 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 
 const ROLES=[
  ['Programme strategy','Set the theme of each edition around a national health priority, from dementia screening in Peru to adverse childhood experiences in Colombia.','<b>4</b> national agendas in 12 months'],
- ['HCP and KOL engagement','Brought in psychiatrists, neurologists, geriatricians, a neurosurgeon, a neuropsychologist and public health specialists as faculty.','<b>16</b> invited faculty and <b>10</b> early-career presenters'],
- ['Partnerships','Secured co-organisers, sponsors and endorsements from medical societies, hospitals and universities.','<b>3</b> national medical societies among <b>16</b> partners'],
- ['Audience acquisition','Ran registration through online forms and email, promoted through social media and peer networks.','<b>297</b> registrations, Bolivia <b>118%</b> of capacity'],
+ ['HCP and KOL engagement','Brought in psychiatrists, neurologists, geriatricians, a neurosurgeon, a neuropsychologist and public health specialists as faculty.','Plus <b>10</b> early-career research presentations'],
+ ['Partnerships and stakeholder management','Secured co-organisers, sponsors and endorsements from medical societies, hospitals and universities, and aligned each programme with a local co-chair.','<b>3</b> national medical societies on board'],
+ ['Audience acquisition','Ran registration through online forms and email, promoted through social media and peer networks.','Peak of <b>89</b> registrations in one week in Peru'],
  ['Virtual event delivery','Hosted live programmes of three and a half to seven hours on Microsoft Teams, with talks, a panel debate and open discussion.','Peak of <b>41</b> people connected at once'],
- ['Evaluation and insight','Measured attendance and retention from platform data and ran a post-event satisfaction survey.','<b>100%</b> would recommend, <b>87.5%</b> rated interaction well']
+ ['Evaluation and insight','Measured attendance and retention from platform data and ran a post-event satisfaction survey.','<b>7</b>-question satisfaction survey plus open feedback']
 ];
 $('roles').innerHTML=ROLES.map(r=>`<div class="role"><h3>${r[0]}</h3><p>${r[1]}</p><div class="ev">${r[2]}</div></div>`).join('');
 
